@@ -1,6 +1,7 @@
 [user]
 	name = Andrew Gunnerson
-	signingkey = key::ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDOe6/tBnO7xZhAWXRj3ApUYgn+XZ0wnQiXM8B7tPgv4
+	signingkey = key::ecdsa-sha2-nistp521 AAAAE2VjZHNhLXNoYTItbmlzdHA1MjEAAAAIbmlzdHA1MjEAAACFBABt85I9r6oUSJuVzyr0QUPbPSz7L2jgZ7EGst/vdFBrGEfA8cUjuExL+UTV9JWtlM0RqRCqCVaExRa9t86OaBLyeAElO3RWOEGU7sxF3K9Is7e/sMdKcoBjrvfHJO8oqXPneowTMDScMREecrd/q1tnq6TLPlhOhrhs5D1PHa84pNsi/Q==
+
 [gpg]
 	format = ssh
 [gpg "ssh"]
