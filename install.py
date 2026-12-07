@@ -56,6 +56,9 @@ def main():
     dotfiles = Path(sys.path[0])
     files = dotfiles / 'files'
 
+    if shutil.which('android'):
+        link(home / '.androidrc', files / 'androidrc')
+
     if shutil.which('bat'):
         bat_dir = subprocess.check_output(('bat', '--config-dir')).rstrip()
 
