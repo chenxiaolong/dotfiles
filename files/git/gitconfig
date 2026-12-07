@@ -23,3 +23,6 @@
 	path = .gitconfig.delta
 	path = .gitconfig.urls
 	path = .gitconfig.local
+[color]
+	# This is the default, but AOSP's repo tool prompts interactively if it's unset.
+	ui = auto
